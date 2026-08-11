@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id" class="cover-open">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Sebuah persembahan ulang tahun dari OSIM untuk Ustadzah Afrida.">
+    <title>Ulang Tahun Ustadzah Afrida</title>
+    <link rel="preload" href="./static/photos/cover.jpeg" as="image">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+</head>
+
+<body class="cover-open">
+    <!-- MUSIK -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="./static/music/lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <button
+        class="music-button"
+        id="musicButton"
+        type="button"
+        aria-label="Putar musik latar"
+        aria-pressed="false"
+    >🎵</button>
+
+    <!-- COVER -->
+    <div
+        class="cover"
+        id="cover"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Sampul undangan"
+    >
+        <img
+            class="cover-image"
+            src="./static/photos/cover.jpeg"
+            alt="Cover"
+            fetchpriority="high"
+        >
+
+        <div class="cover-overlay" aria-hidden="true"></div>
+
+        <div class="cover-card">
+            <div class="cover-small">
+                Sebuah Persembahan dari OSIM
+            </div>
+
+            <h1>
+                Untuk Ustadzah Afrida 🤍
+            </h1>
+
+            <p>
+                Ada sebuah kejutan kecil
+                yang ingin kami persembahkan
+                untuk Ustadzah.
+            </p>
+
+            <button class="open-button" id="openInvitationButton" type="button">
+                🎁 Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <main id="mainContent" inert aria-hidden="true">
+        <!-- HERO -->
+        <section class="hero" id="heroSection" tabindex="-1" aria-label="Ucapan ulang tahun">
+            <video id="heroVideo" muted loop playsinline preload="auto">
+                <source src="./static/videos/video1.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-overlay" aria-hidden="true"></div>
+
+            <div class="hero-card">
+                <div class="hero-small">
+                    Sebuah Persembahan dari OSIM
+                </div>
+
+                <h2>
+                    Selamat<br>
+                    Ulang Tahun
+                </h2>
+
+                <div class="nama">
+                    Untuk
+                    <br>
+                    <strong>Ustadzah Afrida</strong>
+                    <br>
+                    Pembina OSIM
+                </div>
+            </div>
+        </section>
+
+        <!-- UCAPAN -->
+        <section>
+            <div class="judul">
+                <h2>Barakallahu Fii Umrik 🌷</h2>
+                <div class="divider" aria-hidden="true"></div>
+                <p>
+                    Sebuah ucapan penuh doa
+                    dari kami
+                </p>
+            </div>
+
+            <div class="ucapan">
+                <p>
+                    Selamat ulang tahun,
+                    Ustadzah Afrida.
+                </p>
+
+                <!-- FOTO 1 -->
+                <div class="memory-photo">
+                    <img
+                        src="./static/photos/foto1.jpeg"
+                        alt="Kenangan bersama Ustadzah Afrida"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="memory-caption">
+                        Sebuah kenangan yang selalu kami simpan 🤍
+                    </div>
+                </div>
+
+                <p>
+                    Semoga Allah SWT senantiasa
+                    memberikan kesehatan,
+                    keberkahan umur,
+                    kebahagiaan, serta kemudahan
+                    dalam setiap langkah Ustadzah.
+                </p>
+
+                <!-- FOTO 2 -->
+                <div class="memory-photo">
+                    <img
+                        src="./static/photos/foto2.jpeg"
+                        alt="Kenangan bersama Ustadzah Afrida"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="memory-caption">
+                        Terima kasih untuk setiap momen indah 🌷
+                    </div>
+                </div>
+
+                <p>
+                    Terima kasih telah menjadi
+                    pembimbing, penyemangat,
+                    dan sosok yang selalu
+                    memberikan inspirasi
+                    kepada kami.
+                </p>
+
+                <!-- FOTO 3 -->
+                <div class="memory-photo">
+                    <img
+                        src="./static/photos/foto3.jpeg"
+                        alt="Kenangan bersama Ustadzah Afrida"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="memory-caption">
+                        Momen sederhana yang begitu berarti 🤍
+                    </div>
+                </div>
+
+                <p>
+                    Setiap nasihat,
+                    perhatian, dan kebaikan
+                    yang Ustadzah berikan
+                    akan selalu menjadi
+                    bagian dari kenangan
+                    yang kami bawa.
+                </p>
+
+                <!-- FOTO 4 -->
+                <div class="memory-photo">
+                    <img
+                        src="./static/photos/foto4.jpeg"
+                        alt="Kenangan bersama Ustadzah Afrida"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="memory-caption">
+                        Terima kasih telah menjadi bagian dari perjalanan kami ✨
+                    </div>
+                </div>
+
+                <p>
+                    Semoga setiap ilmu,
+                    nasihat,
+                    perhatian,
+                    dan kebaikan yang Ustadzah
+                    berikan menjadi amal jariyah
+                    yang terus mengalir.
+                </p>
+
+                <!-- FOTO 5 -->
+                <div class="memory-photo">
+                    <img
+                        src="./static/photos/foto5.jpeg"
+                        alt="Kenangan bersama Ustadzah Afrida"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="memory-caption">
+                        Kenangan yang akan selalu kami ingat 📸
+                    </div>
+                </div>
+
+                <p>
+                    Semoga Allah selalu memberikan
+                    tempat terbaik untuk Ustadzah,
+                    melimpahkan keberkahan dalam
+                    setiap langkah, serta menjadikan
+                    setiap perjuangan sebagai
+                    ibadah yang bernilai.
+                </p>
+
+                <!-- FOTO 6 -->
+                <div class="memory-photo">
+                    <img
+                        src="./static/photos/foto6.jpeg"
+                        alt="Kenangan bersama Ustadzah Afrida"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <div class="memory-caption">
+                        Dari kami, dengan penuh doa dan kasih 🤍
+                    </div>
+                </div>
+
+                <p class="doa">
+                    🤍 Semoga selalu dalam
+                    lindungan Allah SWT.
+                    <br><br>
+                    Aamiin Ya Rabbal 'Alamin.
+                </p>
+            </div>
+        </section>
+
+        <!-- VIDEO 2 -->
+        <section class="video-section">
+            <div class="judul">
+                <h2>Kenangan Bersama 🎬</h2>
+                <p>
+                    Sebuah video kecil untuk
+                    Ustadzah Afrida
+                </p>
+            </div>
+
+            <div class="video-container">
+                <video controls playsinline preload="metadata">
+                    <source src="./static/videos/video2.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+
+        <!-- GALERI -->
+        <section>
+            <div class="judul">
+                <h2>Kenangan Bersama 📸</h2>
+                <div class="divider" aria-hidden="true"></div>
+                <p>Klik foto untuk melihat slideshow</p>
+            </div>
+
+            <div class="gallery">
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="0" aria-label="Buka Foto 1">
+                        <img src="./static/photos/foto1.jpeg" alt="Foto 1" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="1" aria-label="Buka Foto 2">
+                        <img src="./static/photos/foto2.jpeg" alt="Foto 2" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="2" aria-label="Buka Foto 3">
+                        <img src="./static/photos/foto3.jpeg" alt="Foto 3" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="3" aria-label="Buka Foto 4">
+                        <img src="./static/photos/foto4.jpeg" alt="Foto 4" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="4" aria-label="Buka Foto 5">
+                        <img src="./static/photos/foto5.jpeg" alt="Foto 5" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="5" aria-label="Buka Foto 6">
+                        <img src="./static/photos/foto6.jpeg" alt="Foto 6" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="6" aria-label="Buka Foto 7">
+                        <img src="./static/photos/foto7.jpeg" alt="Foto 7" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="7" aria-label="Buka Foto 8">
+                        <img src="./static/photos/foto8.jpeg" alt="Foto 8" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="8" aria-label="Buka Foto 9">
+                        <img src="./static/photos/foto9.jpeg" alt="Foto 9" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="9" aria-label="Buka Foto 10">
+                        <img src="./static/photos/foto10.jpeg" alt="Foto 10" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="10" aria-label="Buka Foto 11">
+                        <img src="./static/photos/foto11.jpeg" alt="Foto 11" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="11" aria-label="Buka Foto 12">
+                        <img src="./static/photos/foto12.jpeg" alt="Foto 12" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="12" aria-label="Buka Foto 13">
+                        <img src="./static/photos/foto13.jpeg" alt="Foto 13" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="13" aria-label="Buka Foto 14">
+                        <img src="./static/photos/foto14.jpeg" alt="Foto 14" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="14" aria-label="Buka Foto 15">
+                        <img src="./static/photos/foto15.jpeg" alt="Foto 15" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="15" aria-label="Buka Foto 16">
+                        <img src="./static/photos/foto16.jpeg" alt="Foto 16" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="16" aria-label="Buka Foto 17">
+                        <img src="./static/photos/foto17.jpeg" alt="Foto 17" loading="lazy" decoding="async">
+                    </button>
+                </div>
+                <div class="gallery-item">
+                    <button class="gallery-button" type="button" data-photo-index="17" aria-label="Buka Foto 18">
+                        <img src="./static/photos/foto18.jpeg" alt="Foto 18" loading="lazy" decoding="async">
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDESHOW -->
+        <div
+            class="lightbox"
+            id="lightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Galeri foto"
+            aria-hidden="true"
+        >
+            <button class="lightbox-control close" id="closeLightbox" type="button" aria-label="Tutup galeri">
+                &times;
+            </button>
+
+            <button class="lightbox-control prev" id="previousPhoto" type="button" aria-label="Foto sebelumnya">
+                &#10094;
+            </button>
+
+            <img id="bigPhoto" alt="Foto besar">
+
+            <button class="lightbox-control next" id="nextPhoto" type="button" aria-label="Foto berikutnya">
+                &#10095;
+            </button>
+
+            <div class="counter" id="counter" aria-live="polite"></div>
+        </div>
+
+        <!-- VIDEO 3 -->
+        <section class="video-section">
+            <div class="judul">
+                <h2>Sebelum Kita Berpisah 🤍</h2>
+                <p>
+                    Satu video terakhir
+                    untuk Ustadzah
+                </p>
+            </div>
+
+            <div class="video-container">
+                <video controls playsinline preload="metadata">
+                    <source src="./static/videos/video3.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+
+        <!-- GOOGLE MEET -->
+        <section class="meet">
+            <div class="meet-content">
+                <h2>Sampai Bertemu 🤍</h2>
+
+                <p>
+                    Mari bergabung bersama kami
+                    untuk memberikan ucapan terbaik
+                    kepada Ustadzah Afrida.
+                </p>
+
+                <a
+                    class="button"
+                    href="https://meet.google.com/tsm-bjon-kza"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >🎥 Join Google Meet</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="pageFooter" inert aria-hidden="true">
+        Dibuat dengan penuh doa
+        dan kasih oleh OSIM 🤍
+    </footer>
+</body>
+</html>
